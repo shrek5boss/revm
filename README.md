@@ -26,7 +26,7 @@ Here is a list of guiding principles that Revm follows.
 
 # Project
 
-Structure:
+$tructure:
 
 * crates
   * revm -> main EVM library.
